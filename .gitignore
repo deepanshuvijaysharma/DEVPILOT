@@ -1,1 +1,3 @@
 backend/.env
+client/.env.local
+client/node_modules/
